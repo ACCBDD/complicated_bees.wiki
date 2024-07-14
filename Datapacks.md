@@ -90,4 +90,4 @@ A Mutation is a 'recipe' that takes two species and has a chance of producing a 
 ```
 
 * The `first`, `second`, and `result` fields are resource locations pointing to [Species](#species) for their respective roles.
-* The `chance` field defines the chance that a collision of the `first` and `second` species will result in the `result` [Species](#species)`.
+* The `chance` field defines the chance that a collision of the `first` and `second` species will result in the `result` [Species](#species).
