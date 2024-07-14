@@ -31,7 +31,7 @@ A Chromosome is an internal data structure that is used in [Species](#species) d
 The fields here are self-explanatory. For more information on the available base mod genes, check out the Genes page.
 
 # Comb
-Combs are special items that a centrifuge can turn into other items. In the datapack folder structure, they belong in the `complicated_bees/comb` folder. They are defined as follows:
+A Comb is a special item that a centrifuge can turn into other items. In the datapack folder structure, it belongs in the `complicated_bees/comb` folder. It is defined as follows:
 
 ```json
 {
@@ -47,7 +47,7 @@ Combs are special items that a centrifuge can turn into other items. In the data
 * The `products` list defines the [Products](#product) that the comb will produce in the centrifuge.
 
 # Species
-A Species defines a species of bee available in the mod. In the datapack folder structure, they belong in the `complicated_bees/species` folder. They are defined as follows:
+A Species defines a species of bee available in the mod. In the datapack folder structure, it belongs in the `complicated_bees/species` folder. It is defined as follows:
 
 ```json
 {
@@ -68,10 +68,9 @@ A Species defines a species of bee available in the mod. In the datapack folder 
 * The `products` field defines [Products](#product) this species will normally produce.
 * The `specialty_products` field defines [Products](#product) this species will produce when ecstatic (all bee requirements are exactly satisfied - i.e. temperature and humidity are exact, not tolerated)
 * The `default_chromosome` field defines a [Chromosome](#chromosome) that the species will use as its 'purebred' version dropping from hives as well as the chromosome that will generate on a bee when a `Mutation` creates this species.
-*
 
 # Flower
-A Flower is a set of blocks that will count as satisfying a `complicated_bees:flower` gene pointing to said Flower. In the datapack folder structure, they belong in the `complicated_bees/flower` folder. They are defined as follows:
+A Flower is a set of blocks that will count as satisfying a `complicated_bees:flower` gene pointing to said Flower. In the datapack folder structure, it belongs in the `complicated_bees/flower` folder. It is defined as follows:
 
 ```json
 {
@@ -88,7 +87,7 @@ A Flower is a set of blocks that will count as satisfying a `complicated_bees:fl
 * The `tags` field defines a list of block tags that will count as this `Flower`.
 
 # Mutation
-A Mutation is a 'recipe' that takes two species and has a chance of producing a third species. Every time two chromosomes combine, if the two chromosomes can result in a `Mutation`, the mod will roll to see if a `Mutation` occurs. If it does, the game wholesale replaces the resulting chromosome with the result `Species'` `default_chromosome`. They are defined as follows:
+A Mutation is a 'recipe' that takes two species and has a chance of producing a third species. Every time two chromosomes combine, if the two chromosomes can result in a `Mutation`, the mod will roll to see if a `Mutation` occurs. If it does, the game wholesale replaces the resulting chromosome with the result `Species'` `default_chromosome`. In the datapack folder structure, it belongs in the `complicated_bees/mutation` folder. It is defined as follows:
 
 ```json
 {
