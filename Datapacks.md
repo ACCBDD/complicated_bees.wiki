@@ -1,0 +1,1 @@
+The vast majority of configuration for this mod can be done through datapacks. 
