@@ -1,7 +1,7 @@
 The vast majority of configuration for this mod can be done through datapacks. 
 
 # Product
-Products is an internal data structure that is used in Comb and Species definitions. It is essentially a representation for an item stack that can take nbt data, item count, and chance. it is defined as follows:
+A Product is an internal data structure that is used in Comb and Species definitions. It is essentially a representation for an item stack that can take nbt data, item count, and chance. It is defined as follows:
 
 ```json
 {
@@ -16,7 +16,19 @@ Products is an internal data structure that is used in Comb and Species definiti
 
 The fields here are self-explanatory.
 
-# Gene
+# Chromosome
+A Chromosome is an internal data structure that is used in [Species](#species) definitions. It is a representation for a list of genes and their data. It is *generally* defined as follows:
+
+```json
+{  
+  "GENE RESOURCE LOCATION": {
+    "data": "DATA - OPTIONAL, DEFAULT VARIES BY GENE",
+    "dominant": "BOOLEAN - OPTIONAL, DEFAULT TRUE"
+  }
+}
+```
+
+The fields here are self-explanatory. For more information on the available base mod genes, check out the Genes page.
 
 # Comb
 Combs are special items that a centrifuge can turn into other items. In the datapack folder structure, they belong in the `complicated_bees/comb` folder. They are defined as follows:
@@ -47,9 +59,7 @@ A Species defines a species of bee available in the mod. In the datapack folder 
   "specialty_products": [
     "COMMA SEPARATED LIST OF Products - OPTIONAL, DEFAULT EMPTY"
   ],
-  "default_chromosome": {
-    "COMMA SEPARATED GROUP OF GENES - OPTIONAL, DEFAULT DEFAULT GENES"
-  }
+  "default_chromosome": "Chromosome DEFINITION - OPTIONAL, DEFAULT EMPTY"
 }
 ```
 
@@ -57,7 +67,7 @@ A Species defines a species of bee available in the mod. In the datapack folder 
 * The `color` field defines the outline color of bees where this species is genetically active. 
 * The `products` field defines [Products](#product) this species will normally produce.
 * The `specialty_products` field defines [Products](#product) this species will produce when ecstatic (all bee requirements are exactly satisfied - i.e. temperature and humidity are exact, not tolerated)
-* The `default_chromosome` field defines a comma separated group of [Genes](#gene) that the species will use as its 'purebred' version dropping from hives as well as the chromosome that will generate on a bee when a `Mutation` creates this species.
+* The `default_chromosome` field defines a [Chromosome](#chromosome) that the species will use as its 'purebred' version dropping from hives as well as the chromosome that will generate on a bee when a `Mutation` creates this species.
 *
 
 # Flower
