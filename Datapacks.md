@@ -32,7 +32,7 @@ Combs are special items that a centrifuge can turn into other items. In the data
 ```
 
 * The `outer_color` and `inner_color` fields define the tinting of the comb item. 
-* The `products` list defines the `Products` that the comb will produce in the centrifuge.
+* The `products` list defines the [Products](#product) that the comb will produce in the centrifuge.
 
 # Species
 A Species defines a species of bee available in the mod. In the datapack folder structure, they belong in the `complicated_bees/species` folder. They are defined as follows:
@@ -55,9 +55,9 @@ A Species defines a species of bee available in the mod. In the datapack folder 
 
 * The `dominant` field defines whether this species is dominant or not. 
 * The `color` field defines the outline color of bees where this species is genetically active. 
-* The `products` field defines `Products` this species will normally produce.
-* The `specialty_products` field defines `Products` this species will produce when ecstatic (all bee requirements are exactly satisfied - i.e. temperature and humidity are exact, not tolerated)
-* The `default_chromosome` field defines a comma separated group of `Genes` that the species will use as its 'purebred' version dropping from hives as well as the chromosome that will generate on a bee when a `Mutation` creates this species.
+* The `products` field defines [Products](#product) this species will normally produce.
+* The `specialty_products` field defines [Products](#product) this species will produce when ecstatic (all bee requirements are exactly satisfied - i.e. temperature and humidity are exact, not tolerated)
+* The `default_chromosome` field defines a comma separated group of [Genes](#gene) that the species will use as its 'purebred' version dropping from hives as well as the chromosome that will generate on a bee when a `Mutation` creates this species.
 *
 
 # Flower
@@ -89,5 +89,5 @@ A Mutation is a 'recipe' that takes two species and has a chance of producing a 
 }
 ```
 
-* The `first`, `second`, and `result` fields are resource locations pointing to `Species` for their respective roles.
-* The `chance` field defines the chance that a collision of the `first` and `second` species will result in the `result` `Species`.
+* The `first`, `second`, and `result` fields are resource locations pointing to [Species](#species) for their respective roles.
+* The `chance` field defines the chance that a collision of the `first` and `second` species will result in the `result` [Species](#species)`.
