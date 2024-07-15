@@ -1,6 +1,10 @@
 The vast majority of configuration for this mod can be done through datapacks. 
 
-# Product
+# Genetics
+There are a variety of things you can change and/or add on the genetic side of things - new species of bees, mutations, and combs, for example.
+
+
+## Product
 A Product is an internal data structure that is used in Comb and Species definitions. It is essentially a representation for an item stack that can take nbt data, item count, and chance. It is defined as follows:
 
 ```json
@@ -16,7 +20,8 @@ A Product is an internal data structure that is used in Comb and Species definit
 
 The fields here are self-explanatory.
 
-# Chromosome
+
+## Chromosome
 A Chromosome is an internal data structure that is used in [Species](#species) definitions. It is a representation for a list of genes and their data. It is *generally* defined as follows:
 
 ```json
@@ -30,7 +35,8 @@ A Chromosome is an internal data structure that is used in [Species](#species) d
 
 The fields here are self-explanatory. For more information on the available base mod genes, check out the Genes page.
 
-# Comb
+
+## Comb
 Combs are special items that a centrifuge can turn into other items. In the datapack folder structure, they belong in the `complicated_bees/comb` folder. They are defined as follows:
 
 ```json
@@ -46,7 +52,8 @@ Combs are special items that a centrifuge can turn into other items. In the data
 * The `outer_color` and `inner_color` fields define the tinting of the comb item. 
 * The `products` list defines the [Products](#product) that the comb will produce in the centrifuge.
 
-# Species
+
+## Species
 A Species defines a species of bee available in the mod. In the datapack folder structure, they belong in the `complicated_bees/species` folder. They are defined as follows:
 
 ```json
@@ -68,9 +75,9 @@ A Species defines a species of bee available in the mod. In the datapack folder 
 * The `products` field defines [Products](#product) this species will normally produce.
 * The `specialty_products` field defines [Products](#product) this species will produce when ecstatic (all bee requirements are exactly satisfied - i.e. temperature and humidity are exact, not tolerated)
 * The `default_chromosome` field defines a [Chromosome](#chromosome) that the species will use as its 'purebred' version dropping from hives as well as the chromosome that will generate on a bee when a `Mutation` creates this species.
-*
 
-# Flower
+
+## Flower
 A Flower is a set of blocks that will count as satisfying a `complicated_bees:flower` gene pointing to said Flower. In the datapack folder structure, they belong in the `complicated_bees/flower` folder. They are defined as follows:
 
 ```json
@@ -87,8 +94,9 @@ A Flower is a set of blocks that will count as satisfying a `complicated_bees:fl
 * The `blocks` field defines a list of blocks that will count as this `Flower`.
 * The `tags` field defines a list of block tags that will count as this `Flower`.
 
-# Mutation
-A Mutation is a 'recipe' that takes two species and has a chance of producing a third species. Every time two chromosomes combine, if the two chromosomes can result in a `Mutation`, the mod will roll to see if a `Mutation` occurs. If it does, the game wholesale replaces the resulting chromosome with the result `Species'` `default_chromosome`. They are defined as follows:
+
+## Mutation
+A Mutation is a 'recipe' that takes two species and has a chance of producing a third species. Every time two chromosomes combine, if the two chromosomes can result in a `Mutation`, the mod will roll to see if a `Mutation` occurs. If it does, the game wholesale replaces the resulting chromosome with the result [Species'](#species) `default_chromosome`. They are defined as follows:
 
 ```json
 {
@@ -101,3 +109,47 @@ A Mutation is a 'recipe' that takes two species and has a chance of producing a 
 
 * The `first`, `second`, and `result` fields are resource locations pointing to [Species](#species) for their respective roles.
 * The `chance` field defines the chance that a collision of the `first` and `second` species will result in the `result` [Species](#species).
+
+
+# Worldgen
+Complicated Bees adds two special things to worldgen - a `bee_nest_decorator` tree decorator as well as a `complicated_bee_nest` feature. Since bee nests are block entities, not block states, you can't use the vanilla `attached_to_leaves` or `simple_block` feature to place them.
+
+## `bee_nest_decorator`
+This tree decorator is used like any other tree decorator - [see the minecraft wiki on how to use this in datapacks.](https://minecraft.wiki/w/Tree#Config) It works similarly to the vanilla `beehive` decorator - it looks for trunk blocks one y-level below the lowest leaf and checks a probability before it attaches a single bee nest on a cardinal direction to one.
+
+```json
+{
+        "type": "complicated_bees:bee_nest_decorator",
+        "probability": "FLOAT BETWEEN 1 AND 0",
+        "species": "Species RESOURCE LOCATION"
+      }
+```
+
+* The `type` field is the type of the decorator. It will always be `"complicated_bees:bee_nest_decorator"`
+* The `probability` field is the chance that this decorator places a bee nest.
+* The `species` field is a resource location pointing to a [Species](#species) that the nest will be associated with.
+
+
+## `complicated_bee_nest`
+This feature type defines a single bee nest associated with a single species. It works similarly to the `simple_block` feature in vanilla.
+
+```json
+{
+  "type": "complicated_bees:complicated_bee_nest",
+  "config": {
+    "species": "Species RESOURCE LOCATION"
+  }
+}
+```
+
+
+# Loot
+Complicated Bees adds a special loot function `inherit_hive_species` meant specifically for bee nests. It takes the `"species"` NBT tag of a bee nest entity and sets the item's genome to one where both chromosomes are the `default_genome` of that [Species](#species).
+
+```json
+{
+  "function": "complicated_bees:inherit_hive_species"
+}
+```
+
+* There are no fields for this function.
