@@ -119,10 +119,10 @@ This tree decorator is used like any other tree decorator - [see the minecraft w
 
 ```json
 {
-        "type": "complicated_bees:bee_nest_decorator",
-        "probability": "FLOAT BETWEEN 1 AND 0",
-        "species": "Species RESOURCE LOCATION"
-      }
+  "type": "complicated_bees:bee_nest_decorator",
+  "probability": "FLOAT BETWEEN 1 AND 0",
+  "species": "Species RESOURCE LOCATION"
+}
 ```
 
 * The `type` field is the type of the decorator. It will always be `"complicated_bees:bee_nest_decorator"`
