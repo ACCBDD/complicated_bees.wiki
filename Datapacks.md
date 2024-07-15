@@ -142,6 +142,9 @@ This feature type defines a single bee nest associated with a single species. It
 }
 ```
 
+* The `type` field is the type of the feature. It will always be `"complicated_bees:complicated_bee_nest"`
+* The `species` field is a resource location pointing to a [Species](#species) that the nest will be associated with.
+
 
 # Loot
 Complicated Bees adds a special loot function `inherit_hive_species` meant specifically for bee nests. It takes the `"species"` NBT tag of a bee nest entity and sets the item's genome to one where both chromosomes are the `default_genome` of that [Species](#species).
