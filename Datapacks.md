@@ -32,7 +32,7 @@ list of genes and their data. It is *generally* defined as follows:
 {
   "GENE RESOURCE LOCATION": {
     "data": "DATA - OPTIONAL, DEFAULT VARIES BY GENE",
-    "dominant": "BOOLEAN - OPTIONAL, DEFAULT TRUE"
+    "dominant": "BOOLEAN - OPTIONAL, DEFAULT FALSE"
   }
 }
 ```
