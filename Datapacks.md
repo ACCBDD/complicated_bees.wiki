@@ -1,5 +1,32 @@
 The vast majority of configuration for this mod can be done through datapacks.
 
+# Recipes
+
+## Centrifuge
+
+The centrifuge has datapack support for recipes. In the datapack structure, these are located in the `recipes` folder, 
+much like vanilla datapack recipes. They are defined as follows:
+
+```json
+{
+  "type": "complicated_bees:centrifuge",
+  "input": {
+    "item": "RESOURCE LOCATION",
+    "count": "POSITIVE INT - OPTIONAL, DEFAULT 1",
+    "nbt": {
+      "NBT DATA - OPTIONAL, DEFAULT EMPTY"
+    },
+  },
+  "outputs": [
+    "COMMA SEPARATED LIST OF Products - OPTIONAL, DEFAULT EMPTY"
+  ]
+}
+```
+
+* The `type` field is always `"complicated_bees:centrifuge"`.
+* The `input` field is an item definition - this has support for specific nbt data/counts of the input item.
+* The `output` field defines [Products](#product) the recipe will produce.
+
 # Genetics
 
 There are a variety of things you can change and/or add on the genetic side of things - new species of bees, mutations,
@@ -41,21 +68,17 @@ The fields here are self-explanatory. For more information on the available base
 
 ## Comb
 
-Combs are special items that a centrifuge can turn into other items. In the datapack folder structure, they belong in
+Combs are special items that a centrifuge can generally turn into other items. In the datapack folder structure, they belong in
 the `complicated_bees/comb` folder. They are defined as follows:
 
 ```json
 {
   "outer_color": "HEX STRING",
   "inner_color": "HEX STRING",
-  "products": [
-    "COMMA SEPARATED LIST OF Products - OPTIONAL, DEFAULT EMPTY"
-  ]
 }
 ```
 
 * The `outer_color` and `inner_color` fields define the tinting of the comb item.
-* The `products` list defines the [Products](#product) that the comb will produce in the centrifuge.
 
 ## Species
 
