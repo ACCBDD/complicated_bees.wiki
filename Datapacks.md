@@ -59,7 +59,7 @@ list of genes and their data. It is *generally* defined as follows:
 {
   "GENE RESOURCE LOCATION": {
     "data": "DATA - OPTIONAL, DEFAULT VARIES BY GENE",
-    "dominant": "BOOLEAN - OPTIONAL, DEFAULT TRUE"
+    "dominant": "BOOLEAN - OPTIONAL, DEFAULT FALSE"
   }
 }
 ```
@@ -150,7 +150,7 @@ result [Species'](#species) `default_chromosome`. They are defined as follows:
 # Worldgen
 
 Complicated Bees adds two special things to worldgen - a `bee_nest_decorator` tree decorator as well as
-a `complicated_bee_nest` feature. Since bee nests are block entities, not block states, you can't use the
+a `complicated_bee_nest` feature type. Since bee nests are block entities, not block states, you can't use the
 vanilla `attached_to_leaves` or `simple_block` feature to place them.
 
 ## `bee_nest_decorator`
