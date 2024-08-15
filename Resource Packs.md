@@ -3,7 +3,7 @@ translation keys.
 
 # Species
 
-Each [Species](./Datapacks.md#species) you add through a datapack will need six corresponding lang file entries:
+Each [Species](Datapacks#species) you add through a datapack will need six corresponding lang file entries:
 
 ```json
 {
@@ -45,7 +45,7 @@ The five flavor keys, if not defined, have default values also defined in a reso
 
 # Comb
 
-Each [Comb](./Datapacks.md#comb) you add through a datapack needs a name defined in a lang file:
+Each [Comb](Datapacks#comb) you add through a datapack needs a name defined in a lang file:
 
 ```json
 {
@@ -54,3 +54,15 @@ Each [Comb](./Datapacks.md#comb) you add through a datapack needs a name defined
 ```
 
 Similar to the `Species` keys, the key is based off of your comb's key as well as your datapack's namespace.
+
+# Comb
+
+Each [Flower](Datapacks#flower) you add through a datapack needs a name defined in a lang file:
+
+```json
+{
+  "flower.complicated_bees.DATAPACK_NAMESPACE:SPECIES_KEY": "FLOWER PLAIN LANGUAGE NAME"
+}
+```
+
+Similar to the `Species` keys, the key is based off of your flower's key as well as your datapack's namespace.

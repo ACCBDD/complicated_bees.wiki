@@ -1,0 +1,302 @@
+There are a variety of genes available for bees. Add-ons can add their own genes - that process is outside the scope of
+this wiki, though.
+
+# Genes
+
+Each of these genes is present in every bee. By default, they are the default (obviously) value of the gene. A gene
+definition in the described format can be added to a [Species' default chromosome definition.](Datapacks#species) A
+species' default chromosome is overlain on top of one of a bee's chromosomes when it has offspring that mutates into
+said species.
+
+## Lifespan
+
+The `lifespan` gene affects how long a bee lives.
+
+Definition:
+
+```json
+{
+  "complicated_bees:lifespan": {
+    "data": "ONE OF THE FOLLOWING: shortest, shorter, short, average, long, longer, longest",
+    "dominant": "BOOLEAN - OPTIONAL"
+  }
+}
+```
+
+Default:
+
+```json
+{
+  "complicated_bees:lifespan": {
+    "data": "shortest",
+    "dominant": "false"
+  }
+}
+```
+
+## Productivity
+
+The `productivity` gene affects the base chance a bee will produce one of its products.
+
+Definition:
+
+```json
+{
+  "complicated_bees:productivity": {
+    "data": "ONE OF THE FOLLOWING: slowest, slower, slow, average, fast, faster, fastest",
+    "dominant": "BOOLEAN - OPTIONAL"
+  }
+}
+```
+
+Default:
+
+```json
+{
+  "complicated_bees:productivity": {
+    "data": "slowest",
+    "dominant": "false"
+  }
+}
+```
+
+## Flower
+
+The `flower` gene affects what [Flower type](Datapacks#flower) a bee needs to be satisfied.
+
+Definition:
+
+```json
+{
+  "complicated_bees:flower": {
+    "data": "A FLOWER RESOURCE KEY",
+    "dominant": "BOOLEAN - OPTIONAL"
+  }
+}
+```
+
+Default:
+
+```json
+{
+  "complicated_bees:flower": {
+    "data": "invalid",
+    "dominant": "false"
+  }
+}
+```
+
+If the `data` field is `"invalid"` the bee's flower condition is always satisfied.
+
+## Fertility
+
+The `fertility` gene affects how many drones a queen produces when she dies.
+
+Definition:
+
+```json
+{
+  "complicated_bees:fertility": {
+    "data": "A POSITIVE INTEGER",
+    "dominant": "BOOLEAN - OPTIONAL"
+  }
+}
+```
+
+Default:
+
+```json
+{
+  "complicated_bees:fertility": {
+    "data": "2",
+    "dominant": "false"
+  }
+}
+```
+
+## Temperature
+
+The `temperature` gene affects what temperature ranges a bee needs to be satisfied.
+
+Definition:
+
+```json
+{
+  "complicated_bees:temperature": {
+    "data": "ONE OF THE FOLLOWING: frozen, icy, cold, normal, warm, hot, hellish",
+    "dominant": "BOOLEAN - OPTIONAL",
+    "tolerance": "ONE OF THE FOLLOWING: none, both_5, both_4, both_3, both_2, both_1, up_5, up_4, up_3, up_2, up_1, down_5, down_4, down_3, down_2, down_1 - OPTIONAL"
+  }
+}
+```
+
+Default:
+
+```json
+{
+  "complicated_bees:temperature": {
+    "data": "normal",
+    "dominant": "false",
+    "tolerance": "none"
+  }
+}
+```
+
+## Humidity
+
+The `humidity` gene affects what humidity ranges a bee needs to be satisfied.
+
+Definition:
+
+```json
+{
+  "complicated_bees:humidity": {
+    "data": "ONE OF THE FOLLOWING: dry, normal, wet",
+    "dominant": "BOOLEAN - OPTIONAL",
+    "tolerance": "ONE OF THE FOLLOWING: none, both_5, both_4, both_3, both_2, both_1, up_5, up_4, up_3, up_2, up_1, down_5, down_4, down_3, down_2, down_1 - OPTIONAL"
+  }
+}
+```
+
+Default:
+
+```json
+{
+  "complicated_bees:humidity": {
+    "data": "normal",
+    "dominant": "false",
+    "tolerance": "none"
+  }
+}
+```
+
+## Effect
+
+The `effect` gene affects what effect a satisfied bee has on its environment. For a list of effects, see the source
+code.
+
+Definition:
+
+```json
+{
+  "complicated_bees:effect": {
+    "data": "AN EFFECT RESOURCE KEY",
+    "dominant": "BOOLEAN - OPTIONAL"
+  }
+}
+```
+
+Default:
+
+```json
+{
+  "complicated_bees:effect": {
+    "data": "2",
+    "dominant": "false"
+  }
+}
+```
+
+## Diurnal
+
+The `diurnal` gene affects whether a bee can work during the day.
+
+Definition:
+
+```json
+{
+  "complicated_bees:diurnal": {
+    "data": "BOOLEAN",
+    "dominant": "BOOLEAN - OPTIONAL"
+  }
+}
+```
+
+Default:
+
+```json
+{
+  "complicated_bees:diurnal": {
+    "data": "true",
+    "dominant": "false"
+  }
+}
+```
+
+## Nocturnal
+
+The `nocturnal` gene affects whether a bee can work during the night.
+
+Definition:
+
+```json
+{
+  "complicated_bees:nocturnal": {
+    "data": "BOOLEAN",
+    "dominant": "BOOLEAN - OPTIONAL"
+  }
+}
+```
+
+Default:
+
+```json
+{
+  "complicated_bees:nocturnal": {
+    "data": "false",
+    "dominant": "false"
+  }
+}
+```
+
+## Cave-dwelling
+
+The `cave_dwelling` gene affects whether a bee can work without seeing the sky.
+
+Definition:
+
+```json
+{
+  "complicated_bees:cave_dwelling": {
+    "data": "BOOLEAN",
+    "dominant": "BOOLEAN - OPTIONAL"
+  }
+}
+```
+
+Default:
+
+```json
+{
+  "complicated_bees:cave_dwelling": {
+    "data": "false",
+    "dominant": "false"
+  }
+}
+```
+
+## Weatherproof
+
+The `weatherproof` gene affects whether a bee can work through downfall.
+
+Definition:
+
+```json
+{
+  "complicated_bees:weatherproof": {
+    "data": "BOOLEAN",
+    "dominant": "BOOLEAN - OPTIONAL"
+  }
+}
+```
+
+Default:
+
+```json
+{
+  "complicated_bees:weatherproof": {
+    "data": "false",
+    "dominant": "false"
+  }
+}
+```
