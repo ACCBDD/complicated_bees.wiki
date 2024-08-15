@@ -10,7 +10,18 @@ said species.
 
 ## Lifespan
 
-The `lifespan` gene affects how long a bee lives.
+The `lifespan` gene affects how long a bee lives:
+
+| Value    | Lifespan (in work ticks) |
+|----------|--------------------------|
+| shortest | 10                       |
+| shorter  | 20                       |
+| short    | 30                       |
+| average  | 40                       |
+| long     | 50                       |
+| longer   | 60                       |
+| longest  | 70                       |
+
 
 Definition:
 
@@ -36,7 +47,17 @@ Default:
 
 ## Productivity
 
-The `productivity` gene affects the base chance a bee will produce one of its products.
+The `productivity` gene affects the base chance a bee will produce one of its products:
+
+| Value   | Product chance multiplier |
+|---------|---------------------------|
+| slowest | 0.3x                      |
+| slower  | 0.5x                      |
+| slow    | 0.8x                      |
+| average | 1x                        |
+| fast    | 1.2x                      |
+| faster  | 1.6x                      |
+| fastest | 2x                        |
 
 Definition:
 
