@@ -3,7 +3,7 @@ translation keys.
 
 # Species
 
-Each [Species](/Datapacks.md#species) you add through a datapack will need six corresponding lang file entries:
+Each [Species](./Datapacks.md#species) you add through a datapack will need six corresponding lang file entries:
 
 ```json
 {
@@ -45,7 +45,7 @@ The five flavor keys, if not defined, have default values also defined in a reso
 
 # Comb
 
-Each [Comb](/Datapacks.md#comb) you add through a datapack needs a name defined in a lang file:
+Each [Comb](./Datapacks.md#comb) you add through a datapack needs a name defined in a lang file:
 
 ```json
 {
