@@ -97,7 +97,7 @@ structure, they belong in the `complicated_bees/species` folder. They are define
 {
   "dominant": "BOOLEAN - OPTIONAL, DEFAULT FALSE",
   "color": "HEX STRING",
-  "hive_color": "HEX STRING - OPTIONAL, DEFAULT -1",
+  "nest_color": "HEX STRING - OPTIONAL, DEFAULT -1",
   "products": [
     "COMMA SEPARATED LIST OF Products - OPTIONAL, DEFAULT EMPTY"
   ],
