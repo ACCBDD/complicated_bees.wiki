@@ -97,6 +97,7 @@ structure, they belong in the `complicated_bees/species` folder. They are define
 {
   "dominant": "BOOLEAN - OPTIONAL, DEFAULT FALSE",
   "color": "HEX STRING",
+  "hive_color": "HEX STRING - OPTIONAL, DEFAULT -1",
   "products": [
     "COMMA SEPARATED LIST OF Products - OPTIONAL, DEFAULT EMPTY"
   ],
@@ -111,6 +112,8 @@ structure, they belong in the `complicated_bees/species` folder. They are define
 
 * The `dominant` field defines whether this species is dominant or not.
 * The `color` field defines the outline color of bees where this species is genetically active.
+* The `hive_color` field defines the color of this species hive - if it is -1 (the default value), then hives will use
+  the `color` field instead.
 * The `products` field defines [Products](#product) this species will normally produce.
 * The `specialty_products` field defines [Products](#product) this species will produce when ecstatic (all bee
   requirements are exactly satisfied - i.e. temperature and humidity are exact, not tolerated)
