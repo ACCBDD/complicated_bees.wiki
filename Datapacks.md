@@ -1,10 +1,11 @@
-The vast majority of configuration for this mod can be done through datapacks.
+The vast majority of configuration for this mod can be done through datapacks. Certain things that get added will also
+need corresponding resource pack lang file entries - see the [Resource Pack section](/Resource%20Packs.md) for more information.
 
 # Recipes
 
 ## Centrifuge
 
-The centrifuge has datapack support for recipes. In the datapack structure, these are located in the `recipes` folder, 
+The centrifuge has datapack support for recipes. In the datapack structure, these are located in the `recipes` folder,
 much like vanilla datapack recipes. They are defined as follows:
 
 ```json
@@ -15,7 +16,7 @@ much like vanilla datapack recipes. They are defined as follows:
     "count": "POSITIVE INT - OPTIONAL, DEFAULT 1",
     "nbt": {
       "NBT DATA - OPTIONAL, DEFAULT EMPTY"
-    },
+    }
   },
   "outputs": [
     "COMMA SEPARATED LIST OF Products - OPTIONAL, DEFAULT EMPTY"
@@ -68,13 +69,14 @@ The fields here are self-explanatory. For more information on the available base
 
 ## Comb
 
-Combs are special items that a centrifuge can generally turn into other items. In the datapack folder structure, they belong in
+Combs are special items that a centrifuge can generally turn into other items. In the datapack folder structure, they
+belong in
 the `complicated_bees/comb` folder. They are defined as follows:
 
 ```json
 {
   "outer_color": "HEX STRING",
-  "inner_color": "HEX STRING",
+  "inner_color": "HEX STRING"
 }
 ```
 
@@ -82,8 +84,9 @@ the `complicated_bees/comb` folder. They are defined as follows:
 
 ## Species
 
-A Species defines a species of bee available in the mod. In the datapack folder structure, they belong in
-the `complicated_bees/species` folder. They are defined as follows:
+A Species defines a species of bee available in the mod. Each species definition also has a translation key and three
+flavor text keys - for more information on those, check the [Resource Pack section of the wiki.](/Resource%20Packs.md) In the datapack folder
+structure, they belong in the `complicated_bees/species` folder. They are defined as follows:
 
 ```json
 {
