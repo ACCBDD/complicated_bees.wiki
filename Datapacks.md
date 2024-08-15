@@ -61,11 +61,16 @@ list of genes and their data. It is *generally* defined as follows:
   "GENE RESOURCE LOCATION": {
     "data": "DATA - OPTIONAL, DEFAULT VARIES BY GENE",
     "dominant": "BOOLEAN - OPTIONAL, DEFAULT FALSE"
-  }
+  },
+  "GENE RESOURCE LOCATION": {
+    "data": "DATA - OPTIONAL, DEFAULT VARIES BY GENE",
+    "dominant": "BOOLEAN - OPTIONAL, DEFAULT FALSE"
+  },
+  ...
 }
 ```
 
-The fields here are self-explanatory. For more information on the available base mod genes, check out the Genes page.
+The fields here are self-explanatory. For more information on the available base mod genes, check out the [Genes](Genes) page.
 
 ## Comb
 
@@ -98,7 +103,9 @@ structure, they belong in the `complicated_bees/species` folder. They are define
   "specialty_products": [
     "COMMA SEPARATED LIST OF Products - OPTIONAL, DEFAULT EMPTY"
   ],
-  "default_chromosome": "Chromosome DEFINITION - OPTIONAL, DEFAULT EMPTY"
+  "default_chromosome": {
+    "Chromosome DEFINITION - OPTIONAL, DEFAULT EMPTY"
+  }
 }
 ```
 
