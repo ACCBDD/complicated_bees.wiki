@@ -40,7 +40,7 @@ Default:
 {
   "complicated_bees:lifespan": {
     "data": "shortest",
-    "dominant": "false"
+    "dominant": "true"
   }
 }
 ```
@@ -76,7 +76,7 @@ Default:
 {
   "complicated_bees:productivity": {
     "data": "slowest",
-    "dominant": "false"
+    "dominant": "true"
   }
 }
 ```
@@ -102,7 +102,7 @@ Default:
 {
   "complicated_bees:flower": {
     "data": "invalid",
-    "dominant": "false"
+    "dominant": "true"
   }
 }
 ```
@@ -130,7 +130,7 @@ Default:
 {
   "complicated_bees:fertility": {
     "data": "2",
-    "dominant": "false"
+    "dominant": "true"
   }
 }
 ```
@@ -157,7 +157,7 @@ Default:
 {
   "complicated_bees:temperature": {
     "data": "normal",
-    "dominant": "false",
+    "dominant": "true",
     "tolerance": "none"
   }
 }
@@ -185,7 +185,7 @@ Default:
 {
   "complicated_bees:humidity": {
     "data": "normal",
-    "dominant": "false",
+    "dominant": "true",
     "tolerance": "none"
   }
 }
@@ -213,7 +213,7 @@ Default:
 {
   "complicated_bees:effect": {
     "data": "2",
-    "dominant": "false"
+    "dominant": "true"
   }
 }
 ```
@@ -239,7 +239,7 @@ Default:
 {
   "complicated_bees:diurnal": {
     "data": "true",
-    "dominant": "false"
+    "dominant": "true"
   }
 }
 ```
@@ -265,7 +265,7 @@ Default:
 {
   "complicated_bees:nocturnal": {
     "data": "false",
-    "dominant": "false"
+    "dominant": "true"
   }
 }
 ```
@@ -291,7 +291,7 @@ Default:
 {
   "complicated_bees:cave_dwelling": {
     "data": "false",
-    "dominant": "false"
+    "dominant": "true"
   }
 }
 ```
@@ -317,7 +317,7 @@ Default:
 {
   "complicated_bees:weatherproof": {
     "data": "false",
-    "dominant": "false"
+    "dominant": "true"
   }
 }
 ```

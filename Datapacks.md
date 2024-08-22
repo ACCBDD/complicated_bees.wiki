@@ -60,11 +60,11 @@ list of genes and their data. It is *generally* defined as follows:
 {
   "GENE RESOURCE LOCATION": {
     "data": "DATA - OPTIONAL, DEFAULT VARIES BY GENE",
-    "dominant": "BOOLEAN - OPTIONAL, DEFAULT FALSE"
+    "dominant": "BOOLEAN - OPTIONAL, DEFAULT TRUE"
   },
   "GENE RESOURCE LOCATION": {
     "data": "DATA - OPTIONAL, DEFAULT VARIES BY GENE",
-    "dominant": "BOOLEAN - OPTIONAL, DEFAULT FALSE"
+    "dominant": "BOOLEAN - OPTIONAL, DEFAULT TRUE"
   },
   ...
 }
@@ -95,7 +95,7 @@ structure, they belong in the `complicated_bees/species` folder. They are define
 
 ```json
 {
-  "dominant": "BOOLEAN - OPTIONAL, DEFAULT FALSE",
+  "dominant": "BOOLEAN - OPTIONAL, DEFAULT TRUE",
   "color": "HEX STRING",
   "products": [
     "COMMA SEPARATED LIST OF Products - OPTIONAL, DEFAULT EMPTY"
