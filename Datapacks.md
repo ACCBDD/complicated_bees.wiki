@@ -96,6 +96,7 @@ structure, they belong in the `complicated_bees/species` folder. They are define
 ```json
 {
   "dominant": "BOOLEAN - OPTIONAL, DEFAULT TRUE",
+  "foil": "BOOLEAN - OPTIONAL, DEFAULT FALSE",
   "color": "HEX STRING",
   "nest_color": "HEX STRING - OPTIONAL, DEFAULT -1",
   "products": [
@@ -110,7 +111,8 @@ structure, they belong in the `complicated_bees/species` folder. They are define
 }
 ```
 
-* The `dominant` field defines whether this species is dominant or not.
+* The `dominant` field defines whether this species is dominant.
+* The `foil` field defines whether bees with this species are shown with an enchantment glint.
 * The `color` field defines the outline color of bees where this species is genetically active.
 * The `hive_color` field defines the color of this species hive - if it is -1 (the default value), then hives will use
   the `color` field instead.
