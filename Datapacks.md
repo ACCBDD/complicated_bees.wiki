@@ -1,5 +1,6 @@
 The vast majority of configuration for this mod can be done through datapacks. Certain things that get added will also
-need corresponding resource pack lang file entries - see the [Resource Pack section](Resource%20Packs) for more information.
+need corresponding resource pack lang file entries - see the [Resource Pack section](Resource%20Packs) for more
+information.
 
 # Recipes
 
@@ -70,7 +71,8 @@ list of genes and their data. It is *generally* defined as follows:
 }
 ```
 
-The fields here are self-explanatory. For more information on the available base mod genes, check out the [Genes](Genes) page.
+The fields here are self-explanatory. For more information on the available base mod genes, check out the [Genes](Genes)
+page.
 
 ## Comb
 
@@ -90,7 +92,8 @@ the `complicated_bees/comb` folder. They are defined as follows:
 ## Species
 
 A Species defines a species of bee available in the mod. Each species definition also has a translation key and three
-flavor text keys - for more information on those, check the [Resource Pack section of the wiki.](Resource%20Packs) In the datapack folder
+flavor text keys - for more information on those, check the [Resource Pack section of the wiki.](Resource%20Packs) In
+the datapack folder
 structure, they belong in the `complicated_bees/species` folder. They are defined as follows:
 
 ```json
@@ -151,7 +154,10 @@ result [Species'](#species) `default_chromosome`. They are defined as follows:
   "first": "Species RESOURCE LOCATION",
   "second": "Species RESOURCE LOCATION",
   "result": "Species RESOURCE LOCATION",
-  "chance": "FLOAT BETWEEN 1 AND 0"
+  "chance": "FLOAT BETWEEN 1 AND 0",
+  "conditions": {
+    "OPTIONAL": "DEFAULT BLANK"
+  }
 }
 ```
 
@@ -159,6 +165,8 @@ result [Species'](#species) `default_chromosome`. They are defined as follows:
   roles.
 * The `chance` field defines the chance that a collision of the `first` and `second` species will result in
   the `result` [Species](#species).
+* The `conditions` field defines [special conditions](Conditions) that must be met for the mutation to occur; all
+  conditions need to be satisfied for the mutation to be possible.
 
 # Worldgen
 

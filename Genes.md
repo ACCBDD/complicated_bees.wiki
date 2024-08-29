@@ -14,13 +14,13 @@ The `lifespan` gene affects how long a bee lives:
 
 | Value    | Lifespan (in work ticks) |
 |----------|--------------------------|
-| shortest | 10                       |
-| shorter  | 20                       |
-| short    | 30                       |
-| average  | 40                       |
-| long     | 50                       |
-| longer   | 60                       |
-| longest  | 70                       |
+| shortest | 15                       |
+| shorter  | 25                       |
+| short    | 35                       |
+| average  | 50                       |
+| long     | 65                       |
+| longer   | 75                       |
+| longest  | 90                       |
 
 
 Definition:
@@ -56,8 +56,8 @@ The `productivity` gene affects the base chance a bee will produce one of its pr
 | slow    | 0.8x                      |
 | average | 1x                        |
 | fast    | 1.2x                      |
-| faster  | 1.6x                      |
-| fastest | 2x                        |
+| faster  | 1.5x                      |
+| fastest | 1.7x                      |
 
 Definition:
 
