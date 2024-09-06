@@ -55,7 +55,7 @@ Each [Comb](Datapacks#comb) you add through a datapack needs a name defined in a
 
 Similar to the `Species` keys, the key is based off of your comb's key as well as your datapack's namespace.
 
-# Comb
+# Flower
 
 Each [Flower](Datapacks#flower) you add through a datapack needs a name defined in a lang file:
 
