@@ -63,7 +63,7 @@ Definition:
 ```json
 {
   "complicated_bees:humidity": {
-    "min": "ONE OF THE FOLLOWING: dry, normal, wet,
+    "min": "ONE OF THE FOLLOWING: dry, normal, wet",
     "max": "ONE OF THE FOLLOWING: dry, normal, wet"
   }
 }
