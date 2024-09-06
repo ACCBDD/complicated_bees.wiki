@@ -100,6 +100,11 @@ structure, they belong in the `complicated_bees/species` folder. They are define
 {
   "dominant": "BOOLEAN - OPTIONAL, DEFAULT TRUE",
   "foil": "BOOLEAN - OPTIONAL, DEFAULT FALSE",
+  "models": [
+    "RESOURCE KEY FOR DRONE MODEL OVERRIDE - OPTIONAL, DEFAULT 'complicated_bees:item/drone'",
+    "RESOURCE KEY FOR PRINCESS MODEL OVERRIDE - OPTIONAL, DEFAULT 'complicated_bees:item/princess'",
+    "RESOURCE KEY FOR QUEEN MODEL OVERRIDE - OPTIONAL, DEFAULT 'complicated_bees:item/queen'"
+  ],
   "color": "HEX STRING",
   "nest_color": "HEX STRING - OPTIONAL, DEFAULT -1",
   "products": [
@@ -116,6 +121,9 @@ structure, they belong in the `complicated_bees/species` folder. They are define
 
 * The `dominant` field defines whether this species is dominant.
 * The `foil` field defines whether bees with this species are shown with an enchantment glint.
+* The `models` field defines three model overrides for the drone, princess, and queen versions of the species - you
+  *must* have three entries here, if the field is defined. Please note that `layer1` in the model file will be tinted
+  according to the Species' `color` field.
 * The `color` field defines the outline color of bees where this species is genetically active.
 * The `hive_color` field defines the color of this species hive - if it is -1 (the default value), then hives will use
   the `color` field instead.
