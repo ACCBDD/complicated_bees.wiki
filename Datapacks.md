@@ -93,8 +93,8 @@ the `complicated_bees/comb` folder. They are defined as follows:
 
 A Species defines a species of bee available in the mod. Each species definition also has a translation key and three
 flavor text keys - for more information on those, check the [Resource Pack section of the wiki.](Resource%20Packs) In
-the datapack folder
-structure, they belong in the `complicated_bees/species` folder. They are defined as follows:
+the datapack folder structure, they belong in the `complicated_bees/species` folder. These can also be generated
+using [this handy tool](https://accbdd.github.io/bee_generator.html): They are defined as follows:
 
 ```json
 {
