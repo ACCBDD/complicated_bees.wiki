@@ -220,8 +220,7 @@ Default:
 
 ## Territory
 
-The `territory` gene affects how big the area a bee searches for flowers in is, as well as how big the area effects 
-are applied in.
+The `territory` gene affects how big the area a bee searches for flowers and applies effects in is.
 
 Definition:
 
