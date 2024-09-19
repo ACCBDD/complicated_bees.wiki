@@ -212,22 +212,23 @@ Default:
 ```json
 {
   "complicated_bees:effect": {
-    "data": "2",
+    "data": null,
     "dominant": "true"
   }
 }
 ```
 
-## Diurnal
+## Territory
 
-The `diurnal` gene affects whether a bee can work during the day.
+The `territory` gene affects how big the area a bee searches for flowers in is, as well as how big the area effects 
+are applied in.
 
 Definition:
 
 ```json
 {
-  "complicated_bees:diurnal": {
-    "data": "BOOLEAN",
+  "complicated_bees:territory": {
+    "data": [HORIZONTAL RADIUS, VERTICAL RADIUS],
     "dominant": "BOOLEAN - OPTIONAL"
   }
 }
@@ -237,8 +238,8 @@ Default:
 
 ```json
 {
-  "complicated_bees:diurnal": {
-    "data": "true",
+  "complicated_bees:effect": {
+    "data": [4, 2],
     "dominant": "true"
   }
 }
