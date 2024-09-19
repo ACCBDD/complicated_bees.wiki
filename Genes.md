@@ -238,7 +238,7 @@ Default:
 
 ```json
 {
-  "complicated_bees:effect": {
+  "complicated_bees:territory": {
     "data": [4, 2],
     "dominant": "true"
   }
