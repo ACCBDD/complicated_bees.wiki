@@ -212,22 +212,32 @@ Default:
 ```json
 {
   "complicated_bees:effect": {
-    "data": "2",
+    "data": null,
     "dominant": "true"
   }
 }
 ```
 
-## Diurnal
+## Active Time
 
-The `diurnal` gene affects whether a bee can work during the day.
+The `active_time` gene affects what times a bee is active during:
+
+| Value        | Active during (ticks in the 24000-tick day cycle) |
+|--------------|---------------------------------------------------|
+| diurnal      | 0-12000                                           |
+| nocturnal    | 1300-24000                                        |
+| matutinal    | 22300-24000                                       |
+| vespertine   | 12000-13702                                       |
+| crepuscular  | 12000-13702, 22300-24000                          |
+| cathemeral   | 50% chance at any given time                      |
+| never_sleeps | 0-24000                                           |
 
 Definition:
 
 ```json
 {
-  "complicated_bees:diurnal": {
-    "data": "BOOLEAN",
+  "complicated_bees:active_time": {
+    "data": "ONE OF THE FOLLOWING: diurnal, nocturnal, matutinal, vespertine, crepuscular, cathemeral, never_sleeps",
     "dominant": "BOOLEAN - OPTIONAL"
   }
 }
@@ -237,34 +247,8 @@ Default:
 
 ```json
 {
-  "complicated_bees:diurnal": {
-    "data": "true",
-    "dominant": "true"
-  }
-}
-```
-
-## Nocturnal
-
-The `nocturnal` gene affects whether a bee can work during the night.
-
-Definition:
-
-```json
-{
-  "complicated_bees:nocturnal": {
-    "data": "BOOLEAN",
-    "dominant": "BOOLEAN - OPTIONAL"
-  }
-}
-```
-
-Default:
-
-```json
-{
-  "complicated_bees:nocturnal": {
-    "data": "false",
+  "complicated_bees:active_time": {
+    "data": "diurnal",
     "dominant": "true"
   }
 }
