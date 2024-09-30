@@ -218,6 +218,32 @@ Default:
 }
 ```
 
+## Territory
+
+The `territory` gene affects how big the area a bee searches for flowers and applies effects in is.
+
+Definition:
+
+```json
+{
+  "complicated_bees:territory": {
+    "data": [HORIZONTAL RADIUS, VERTICAL RADIUS],
+    "dominant": "BOOLEAN - OPTIONAL"
+  }
+}
+```
+
+Default:
+
+```json
+{
+  "complicated_bees:territory": {
+    "data": [4, 2],
+    "dominant": "true"
+  }
+}
+```
+
 ## Active Time
 
 The `active_time` gene affects what times a bee is active during:
