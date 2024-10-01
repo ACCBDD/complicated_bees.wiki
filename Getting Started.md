@@ -56,11 +56,31 @@ Punnett square if you're confused on how inheritance works!
 
 To actually see the genes, you'll have to make an analyzer. Once made, use it to open up the interface. You'll have to
 place a bee in the bee slot and some honey drops in the other slot to pacify the bee and analyze it. Once you do, the
-bee's whole genome will be shown to you. You can see its active and inactive genes, what effects (if any) it has, and
-more!
+bee's whole genome will be shown to you. You can see its active and inactive genes, whether a specific gene is dominant
+or recessive, some very special flavor text, and more!
 
 This will let you selectively breed your bees to create the ideal bee for your purposes.
 
+## Dominant and Recessive?
+
+All gene expressions (called 'alleles') are either dominant or recessive. When two different alleles are present within
+a bee's genotype, a dominant allele will be active over a recessive allele. This means to have a recessive allele be
+active in a bee, you have to breed in such a way that produces two recessive alleles within a bee. When there are two
+alleles that are both dominant or both recessive, the active allele is randomly chosen.
+
 # Mutations
 
-Some species of bee, when bred with others, will 
+Some species of bee, when bred with others, will result in a brand-new species of bee! Generally these bees show as
+hybrids with one of the parent species, but occasionally you might get lucky and find a purebred mutation. When a bee
+mutates, one whole chromosome (half of a bee's genetic structure) is completely replaced with the result species' 'pure'
+chromosome. This means you might get some spontaneous generation of traits - new bee effects, temperature tolerances,
+work speeds, and more.
+
+Carefully breed these mutated bees with your current genetic stock to get more! Keep in mind that some species are
+recessive, and will take more effort to breed true.
+
+# Frames
+
+There are a variety of frames that you can create. Each one has a different effect when slotted into an apiary, from
+increasing production to outright changing environmental conditions for the bees inside it. Frames will slowly take
+damage as they are used, necessitating replacement every so often. Mix and match to achieve your ideal set of bonuses! 
