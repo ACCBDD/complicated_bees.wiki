@@ -86,11 +86,10 @@ Punnett square to help you visualize the possible results of a crossbreed!
     <img src="punnettsquare.png" alt="punnett square" width=400px>
 </p>
 
-In the above example, the crossbreeding of a Forest-Plains princess and a Forest-Plains drone results in three possible
-offspring - a pure Forest bee, a Forest-Plains hybrid, and a pure Plains bee.
-
-Each square in the punnett diagram has an equal chance of being selected; therefore, 50% of the time you'll get a
-hybrid, 25% of the time you'll get a pure Forest bee, and 25% of the time you'll get a pure Plains bee.
+In the previous example, the crossbreed of a Forest-Plains princess and a Forest-Plains drone has three possible
+offspring - pure Forest, a Forest-Plains hybrid, and pure Plains. Each square has an equal chance of being selected;
+therefore, when breeding them together, 50% of the time you'll get a hybrid, 25% of the time you'll get pure Forest, and
+25% of the time you'll get pure Plains.
 
 This process happens for every single gene a bee has - to actually see a bee's genes, you'll have to make an analyzer.
 
@@ -126,10 +125,11 @@ chosen.
 # Mutations
 
 Some species of bee, when bred with others, will result in a brand-new species of bee! Generally these bees show as
-hybrids with one of the parent species, but occasionally you might get lucky and find a purebred mutation. When a bee
-mutates, one whole chromosome (half of a bee's genetic structure) is completely replaced with the result species' 'pure'
-chromosome. This means you might get some spontaneous generation of new traits - new bee effects, temperature
-tolerances, work speeds, and more.
+hybrids with one of the parent species, but occasionally you might get lucky and find a purebred mutation.
+
+When an offspring mutates, one whole chromosome (half of a bee's genetic structure) is completely replaced with the
+result species' 'pure' chromosome. This means you might get some spontaneous generation of new traits - new bee effects,
+temperature tolerances, work speeds, and more.
 
 Carefully breed these mutated bees with your current genetic stock to get more! Keep in mind that some species are
 recessive, and will take more effort to breed true.
