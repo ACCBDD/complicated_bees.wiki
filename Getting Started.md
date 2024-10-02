@@ -11,7 +11,10 @@ and End!
 Be careful, though - you'll need a special tool called a Scoop to collect the bees if you want to avoid getting stung in
 retaliation for destroying their homes.
 
-![scoop recipe](scooprecipe.png)
+<p align="center">
+    <img src="scooprecipe.png" alt="scoop recipe" width="100%">
+</p>
+
 
 Next, you'll want to set those bees up in a house of their own, so they can start producing that sweet, sweet, honey! An
 apiary is ideally suited to this task - with easily-accessible space for bees, frames, and products, this wonderful
