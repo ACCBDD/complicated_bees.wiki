@@ -39,11 +39,15 @@ But how do you get the honey out of the combs? It's a little too sticky to manua
 you have MUCH better things to do with your time, I'm sure. Enter the Centrifuge: this machine will spin things really,
 really fast, separating them by density - in this case, your combs into honey, wax, and other potential extra things.
 
+![centrifuge recipe](centrifugerecipe.png)
+
 However, this spinning needs something with a little more oomph than some hot air from burning things. This is where a
 Generator comes in - by taking hot air from burning things, you can generate oomph! (or as others like to call it,
 Redstone Flux a.k.a. RF)
 
-Just put a generator next to a centrifuge, and you'll have your centrifuge up and running in no time!
+![generator recipe](generatorrecipe.png)
+
+Just put a generator next to a centrifuge, give it some fuel, and you'll have your centrifuge up and running in no time!
 
 Most combs produce honey and wax, which have their uses - some combs, though, will produce special resources in addition
 to those.
@@ -52,14 +56,28 @@ to those.
 
 Bees have genes - breeding two different species of princess and drone together will result in a hybrid, or rarely, a
 mutation. These hybrid offspring have a collection of genes from their parents according to mendelian genetics. Use a
-Punnett square if you're confused on how inheritance works!
+Punnett square to help you visualize the possible results of a crossbreed!
 
-To actually see the genes, you'll have to make an analyzer. Once made, use it to open up the interface. You'll have to
-place a bee in the bee slot and some honey drops in the other slot to pacify the bee and analyze it. Once you do, the
-bee's whole genome will be shown to you. You can see its active and inactive genes, whether a specific gene is dominant
-or recessive, some very special flavor text, and more!
+![punnett square](punnettsquare.png)
 
-This will let you selectively breed your bees to create the ideal bee for your purposes.
+In the above example, the crossbreeding of a Forest-Plains princess and a Forest-Plains drone results in three possible
+results for the offspring - a pure Forest bee, a Forest-Plains hybrid, and a pure Plains bee. Each square in the punnett
+diagram has an equal (25%) chance of being selected; therefore, when breeding these two bees together, 50% of the time
+you'll get a hybrid, 25% of the time you'll get a pure Forest bee, and 25% of the time you'll get a pure Plains bee.
+
+This process happens for every single gene a bee has - productivity, environmental preferences and tolerances, effects,
+etc. To actually see a bee's genes, you'll have to make an analyzer.
+
+![analyzer recipe](analyzerrecipe.png)
+
+Once made, use it to open up the analyzer interface. You'll have to place a bee in the bee slot and some honey drops in
+the other slot to pacify the bee and analyze it. Once you do, the bee's whole genome will be shown to you. You can see
+its active and inactive genes, whether a specific gene is dominant or recessive, some very special flavor text, and
+more! 
+
+![analyzer showcase](analyzershowcase.gif)
+
+Use this information and Punnett squares to direct your crossbreeding efforts, and create the ultimate bee!
 
 ## Dominant and Recessive?
 
@@ -73,8 +91,8 @@ alleles that are both dominant or both recessive, the active allele is randomly 
 Some species of bee, when bred with others, will result in a brand-new species of bee! Generally these bees show as
 hybrids with one of the parent species, but occasionally you might get lucky and find a purebred mutation. When a bee
 mutates, one whole chromosome (half of a bee's genetic structure) is completely replaced with the result species' 'pure'
-chromosome. This means you might get some spontaneous generation of traits - new bee effects, temperature tolerances,
-work speeds, and more.
+chromosome. This means you might get some spontaneous generation of new traits - new bee effects, temperature
+tolerances, work speeds, and more.
 
 Carefully breed these mutated bees with your current genetic stock to get more! Keep in mind that some species are
 recessive, and will take more effort to breed true.
