@@ -136,6 +136,6 @@ recessive, and will take more effort to breed true.
 
 # Frames
 
-There are a variety of frames that you can create. Each one has a different effect when slotted into an apiary, from
+Frames are consumable 'upgrades' for your apiaries! Each one has a different effect when slotted into an apiary, from
 increasing production to outright changing environmental conditions for the bees inside it. Frames will slowly take
 damage as they are used, necessitating replacement every so often. Mix and match to achieve your ideal set of bonuses! 
