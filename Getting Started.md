@@ -12,7 +12,7 @@ Be careful, though - you'll need a special tool called a Scoop to collect the be
 retaliation for destroying their homes.
 
 <p align="center">
-    <img src="scooprecipe.png" alt="scoop recipe" width="100%">
+    <img src="scooprecipe.png" alt="scoop recipe" width=508px>
 </p>
 
 
