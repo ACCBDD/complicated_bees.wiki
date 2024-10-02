@@ -20,7 +20,9 @@ Next, you'll want to set those bees up in a house of their own, so they can star
 apiary is ideally suited to this task - with easily-accessible space for bees, frames, and products, this wonderful
 little block is a beekeeper's (or, if you're feeling fancy, an apiarist's) best friend!
 
-![apiary recipe](apiaryrecipe.png)
+<p align="center">
+    <img src="apiaryrecipe.png" alt="apiary recipe" width=478px>
+</p>
 
 Bees need specific conditions to work in, which vary by species - generally, bees prefer to work in environments similar
 to the ones they are native to; for example, a Jungle bee would prefer a hot and humid environment. They'll also need
@@ -31,7 +33,9 @@ Once you've located a good spot to set up shop, just plop down your apiary and p
 drone in the bottom, and you're off to the races! A princess and drone combine into a queen, which will produce combs if
 fully satisfied. If the bar on the left turns red, just hover over it to see what else the queen needs to be satisfied.
 
-![breeding animation](breeding.gif)
+<p align="center">
+    <img src="breeding.gif" alt="breeding" width=400px>
+</p>
 
 Now that you have a queen content with her surroundings, she'll slowly produce combs and (eventually) die, leaving
 behind a princess and some drones. Start the cycle all over again, and you have (theoretically) infinite honey!
@@ -42,13 +46,17 @@ But how do you get the honey out of the combs? It's a little too sticky to manua
 you have MUCH better things to do with your time, I'm sure. Enter the Centrifuge: this machine will spin things really,
 really fast, separating them by density - in this case, your combs into honey, wax, and other potential extra things.
 
-![centrifuge recipe](centrifugerecipe.png)
+<p align="center">
+    <img src="centrifugerecipe.png" alt="centrifuge recipe" width=470px>
+</p>
 
 However, this spinning needs something with a little more oomph than some hot air from burning things. This is where a
 Generator comes in - by taking hot air from burning things, you can generate oomph! (or as others like to call it,
 Redstone Flux a.k.a. RF)
 
-![generator recipe](generatorrecipe.png)
+<p align="center">
+    <img src="generatorrecipe.png" alt="generator recipe" width=470px>
+</p>
 
 Just put a generator next to a centrifuge, give it some fuel, and you'll have your centrifuge up and running in no time!
 
@@ -61,7 +69,9 @@ Bees have genes - breeding two different species of princess and drone together 
 mutation. These hybrid offspring have a collection of genes from their parents according to mendelian genetics. Use a
 Punnett square to help you visualize the possible results of a crossbreed!
 
-![punnett square](punnettsquare.png)
+<p align="center">
+    <img src="punnettsquare.png" alt="punnett square" width=400px>
+</p>
 
 In the above example, the crossbreeding of a Forest-Plains princess and a Forest-Plains drone results in three possible
 results for the offspring - a pure Forest bee, a Forest-Plains hybrid, and a pure Plains bee. Each square in the punnett
@@ -71,14 +81,18 @@ you'll get a hybrid, 25% of the time you'll get a pure Forest bee, and 25% of th
 This process happens for every single gene a bee has - productivity, environmental preferences and tolerances, effects,
 etc. To actually see a bee's genes, you'll have to make an analyzer.
 
-![analyzer recipe](analyzerrecipe.png)
+<p align="center">
+    <img src="analyzerrecipe.png" alt="analyzer recipe" width=476px>
+</p>
 
 Once made, use it to open up the analyzer interface. You'll have to place a bee in the bee slot and some honey drops in
 the other slot to pacify the bee and analyze it. Once you do, the bee's whole genome will be shown to you. You can see
 its active and inactive genes, whether a specific gene is dominant or recessive, some very special flavor text, and
 more! 
 
-![analyzer showcase](analyzershowcase.gif)
+<p align="center">
+    <img src="analyzershowcase.gif" alt="analyzer showcase" width=400px>
+</p>
 
 Use this information and Punnett squares to direct your crossbreeding efforts, and create the ultimate bee!
 
