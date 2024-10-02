@@ -75,9 +75,10 @@ Just put a generator next to a centrifuge, give it some fuel, and you'll have yo
 Most combs produce honey and wax, which have their uses - some combs, though, will produce special resources in addition
 to those.
 
-# The Power of Genetics
+# Genetics Overview
 
-Bees have genes - breeding two different species of princess and drone together will result in a hybrid, or rarely, a
+Bees have genes, which control every single thing about them - productivity, environmental preferences and tolerances,
+effects, etc. Breeding two different species of princess and drone together will result in a hybrid, or rarely, a
 mutation. These hybrid offspring have a collection of genes from their parents according to mendelian genetics. Use a
 Punnett square to help you visualize the possible results of a crossbreed!
 
@@ -86,12 +87,17 @@ Punnett square to help you visualize the possible results of a crossbreed!
 </p>
 
 In the above example, the crossbreeding of a Forest-Plains princess and a Forest-Plains drone results in three possible
-results for the offspring - a pure Forest bee, a Forest-Plains hybrid, and a pure Plains bee. Each square in the punnett
-diagram has an equal (25%) chance of being selected; therefore, when breeding these two bees together, 50% of the time
-you'll get a hybrid, 25% of the time you'll get a pure Forest bee, and 25% of the time you'll get a pure Plains bee.
+offspring - a pure Forest bee, a Forest-Plains hybrid, and a pure Plains bee.
 
-This process happens for every single gene a bee has - productivity, environmental preferences and tolerances, effects,
-etc. To actually see a bee's genes, you'll have to make an analyzer.
+Each square in the punnett diagram has an equal chance of being selected; therefore, 50% of the time you'll get a
+hybrid, 25% of the time you'll get a pure Forest bee, and 25% of the time you'll get a pure Plains bee.
+
+This process happens for every single gene a bee has - to actually see a bee's genes, you'll have to make an analyzer.
+
+# The Analyzer
+
+The analyzer lets you examine a bee's genes in-depth, as well as seeing its inactive genes; no more sneaky recessive
+traits ruining your ideal crossbreed!
 
 <p align="center">
     <img src="analyzerrecipe.png" alt="analyzer recipe" width=476px>
