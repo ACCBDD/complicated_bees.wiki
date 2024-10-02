@@ -19,18 +19,13 @@ Just use the scoop to break a bee nest, and you'll get a princess, a couple dron
 
 # The Apiary
 
-Now that you have bees, you'll want to set them up in a house of their own, so they can start producing that sweet, sweet, honey! An
-apiary is ideally suited to this task - with easily-accessible space for bees, frames, and products, this wonderful
-little block is a beekeeper's (or, if you're feeling fancy, an apiarist's) best friend!
+Now that you have bees, you'll want to set them up in a house of their own, so they can start producing that sweet,
+sweet, honey! An apiary is ideally suited to this task - with easily-accessible space for bees, frames, and products,
+this wonderful little block is a beekeeper's (or, if you're feeling fancy, an apiarist's) best friend!
 
 <p align="center">
     <img src="apiaryrecipe.png" alt="apiary recipe" width=478px>
 </p>
-
-Bees need specific conditions to work in, which vary by species - generally, bees prefer to work in environments similar
-to the ones they are native to; for example, a Jungle bee would prefer a hot and humid environment. They'll also need
-specific 'flowers' nearby, which tend to be plants native to whatever biomes the bees are native to. Azaleas, vines,
-dead shrubs, even skulls - all of these and more are potentially flowers that your species of bee might need.
 
 Once you've located a good spot to set up shop, just plop down your apiary and place your princess in the top slot and a
 drone in the bottom, and you're off to the races! A princess and drone combine into a queen, which will produce combs if
@@ -42,6 +37,20 @@ fully satisfied. If the bar on the left turns red, just hover over it to see wha
 
 Now that you have a queen content with her surroundings, she'll slowly produce combs and (eventually) die, leaving
 behind a princess and some drones. Start the cycle all over again, and you have (theoretically) infinite honey!
+
+# Environmental Conditions
+
+Bees need specific conditions to work in, which vary by species - generally, bees prefer to work in environments similar
+to the ones they are native to; for example, a Jungle bee would prefer a hot and humid environment. You can use a meter
+to measure the temperature and humidity of the surrounding areas.
+
+<p align="center">
+    <img src="meterrecipe.png" alt="meter recipe" width=478px>
+</p>
+
+Bees also need specific 'flowers' nearby, which tend to be plants native to whatever biomes the bees are native to.
+Azaleas, vines, dead shrubs, even skulls - all of these and more are potentially flowers that your species of bee might
+need.
 
 # Combs and You
 
@@ -91,7 +100,7 @@ etc. To actually see a bee's genes, you'll have to make an analyzer.
 Once made, use it to open up the analyzer interface. You'll have to place a bee in the bee slot and some honey drops in
 the other slot to pacify the bee and analyze it. Once you do, the bee's whole genome will be shown to you. You can see
 its active and inactive genes, whether a specific gene is dominant or recessive, some very special flavor text, and
-more! 
+more!
 
 <p align="center">
     <img src="analyzershowcase.gif" alt="analyzer showcase" width=400px>
