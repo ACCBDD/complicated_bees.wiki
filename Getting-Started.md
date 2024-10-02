@@ -17,7 +17,9 @@ retaliation for destroying their homes.
 
 Just use the scoop to break a bee nest, and you'll get a princess, a couple drones, and maybe even a comb or two!
 
-Next, you'll want to set those bees up in a house of their own, so they can start producing that sweet, sweet, honey! An
+# The Apiary
+
+Now that you have bees, you'll want to set them up in a house of their own, so they can start producing that sweet, sweet, honey! An
 apiary is ideally suited to this task - with easily-accessible space for bees, frames, and products, this wonderful
 little block is a beekeeper's (or, if you're feeling fancy, an apiarist's) best friend!
 
