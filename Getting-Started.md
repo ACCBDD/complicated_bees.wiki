@@ -54,9 +54,9 @@ need.
 
 # Combs and You
 
-But how do you get the honey out of the combs? It's a little too sticky to manually dig out of the combs cleanly, and
-you have MUCH better things to do with your time, I'm sure. Enter the Centrifuge: this machine will spin things really,
-really fast, separating them by density - in this case, your combs into honey, wax, and other potential extra things.
+How do you get the honey out of combs? It's a little too sticky to manually dig out of the combs cleanly, and you have
+MUCH better things to do with your time, I'm sure. Enter the Centrifuge: this machine will spin things really, really
+fast, separating them by density - in this case, your combs into honey, wax, and other potential extra things.
 
 <p align="center">
     <img src="centrifugerecipe.png" alt="centrifuge recipe" width=470px>
