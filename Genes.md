@@ -251,7 +251,7 @@ The `active_time` gene affects what times a bee is active during:
 | Value        | Active during (ticks in the 24000-tick day cycle) |
 |--------------|---------------------------------------------------|
 | diurnal      | 0-12000                                           |
-| nocturnal    | 1300-24000                                        |
+| nocturnal    | 13000-24000                                        |
 | matutinal    | 22300-24000                                       |
 | vespertine   | 12000-13702                                       |
 | crepuscular  | 12000-13702, 22300-24000                          |
