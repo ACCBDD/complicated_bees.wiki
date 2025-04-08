@@ -105,7 +105,7 @@ using [this handy tool](https://accbdd.github.io/bee_generator.html). They are d
     "RESOURCE KEY FOR PRINCESS MODEL OVERRIDE - OPTIONAL, DEFAULT 'complicated_bees:item/princess'",
     "RESOURCE KEY FOR QUEEN MODEL OVERRIDE - OPTIONAL, DEFAULT 'complicated_bees:item/queen'"
   ],
-  "color": "HEX STRING",
+  "color": "HEX STRING - OPTIONAL, DEFAULT -1",
   "nest_color": "HEX STRING - OPTIONAL, DEFAULT -1",
   "products": [
     "COMMA SEPARATED LIST OF Products - OPTIONAL, DEFAULT EMPTY"
@@ -132,6 +132,9 @@ using [this handy tool](https://accbdd.github.io/bee_generator.html). They are d
   requirements are exactly satisfied - i.e. temperature and humidity are exact, not tolerated)
 * The `default_chromosome` field defines a [Chromosome](#chromosome) that the species will use as its 'purebred' version
   dropping from hives as well as the chromosome that will generate on a bee when a `Mutation` creates this species.
+
+Please note, if you would like to disable a built-in species, you must replace its entry in your datapack with a file
+containing an empty json object `{}`.
 
 ## Flower
 
