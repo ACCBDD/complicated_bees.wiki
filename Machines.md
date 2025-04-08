@@ -1,3 +1,5 @@
+# Mellarium
+
 The Mellarium is an industrially-sized apiary, capable of housing special modules that can kick your production into
 high gear. It provides a baseline 1.25x multiplier to productivity which can be increased through modules.
 
@@ -10,28 +12,46 @@ To build it, place down a 3x3x3 cube of mellarium blocks. If you've done it righ
 
 Try not to build these across chunk borders or right next to each other.
 
-# Modules
+## Modules
 
-## Frame Housings
+### Frame Housings
 
 Frame Housings can hold frames based on their tier - the basic can hold one, the regular two, and the large three. These
 frames will stack multiplicatively.
 
-## Mutator
+### Mutator
 
 The Mutator consumes one catalyst every time a queen dies to increase the chance of it producing mutated offspring -
 check your recipe browser for possible catalysts.
 
-## Temperature Unit
+### Temperature Unit
 
 Every bee lifecycle tick, the Temperature Unit has a chance to consume specific items to increase or decrease the
 temperature of the Mellarium - check your recipe browser for possible fuels.
 
-## Hydroregulator
+### Hydroregulator
 
 Every bee lifecycle tick, the Hydroregulator has a chance to consume specific items to increase or decrease the humidity
 of the Mellarium, with a chance of producing a leftover - check your recipe browser.
 
-## Rain Shield
+### Rain Shield
 
 Using the power of a heart of the sea, the Rain Shield protects bees from inclement weather.
+
+# Microscope
+
+The microscope is an invaluable tool for researching specimens. Place a bee in the top right slot to begin analyzing
+it - you'll be presented with a minigame you'll have to complete. The difficulty of the minigame is based on how complex
+the species is: the further into the mutation tree, the more complex a species.
+
+To help you complete the minigame, you can place extra bees of any type or royal jelly into the highlighted slots below
+the specimen. These items are then consumed when you click the arrow to provide hints towards the game - the more
+complex a specimen, the more bees it takes to get a hint.
+
+Once you complete the minigame, you'll research a random mutation involving the specimen's primary species. Researching
+a mutation grants apiaries placed by you a flat +20% chance for the mutation to occur within them.
+
+# Apid Library
+
+The Apid Library allows you to examine bees in your possession and determine whether they can mutate into new species.
+Simply place a bee in the top right slot and select a mutation on the left (if any) to see more information about it.
