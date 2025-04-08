@@ -7,7 +7,9 @@ The Mellarium also provides a baseline 1.25x multiplier to productivity which ca
 It is also important to note that non-base mellarium blocks can not be placed in the top layer of the Mellarium.
 
 To build it, place down a 3x3x3 cube of mellarium blocks. If you've done it right, the cube will assemble like so:
-![Mellarium](mellarium.png)
+<p align="center">
+    <img src="mellarium.png" alt="mellarium" width=478px>
+</p>
 
 Try not to build these across chunk borders or right next to each other.
 
