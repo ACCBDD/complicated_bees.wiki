@@ -4,10 +4,10 @@ information.
 
 # Recipes
 
-## Centrifuge
+There are a few blocks that have datapack support for recipes. In the datapack structure, these are located in
+the `recipes` folder, much like vanilla datapack recipes. They are defined as follows:
 
-The centrifuge has datapack support for recipes. In the datapack structure, these are located in the `recipes` folder,
-much like vanilla datapack recipes. They are defined as follows:
+## Centrifuge
 
 ```json
 {
@@ -26,8 +26,64 @@ much like vanilla datapack recipes. They are defined as follows:
 ```
 
 * The `type` field is always `"complicated_bees:centrifuge"`.
-* The `input` field is an item definition - this has support for specific nbt data/counts of the input item.
+* The `input` field is an item definition - this has support for specific nbt data/counts of the input item, but does
+  NOT have support for tags.
 * The `output` field defines [Products](#product) the recipe will produce.
+
+## Mutator
+
+```json
+{
+  "type": "complicated_bees:mutator",
+  "input": {
+    "VANILLA MINECRAFT INGREDIENT JSON"
+  },
+  "modifier": 4.0
+}
+```
+
+* The `type` field is always `"complicated_bees:mutator"`.
+* The `input` field follows vanilla minecraft ingredient schema - an ID, a tag with a `#`, or an array containing IDs.
+* The `modifier` field is the multiplier added to the mutation chance of a bee.
+
+## Temperature Unit
+
+```json
+{
+  "type": "complicated_bees:temp_unit",
+  "input": {
+    "VANILLA MINECRAFT INGREDIENT JSON"
+  },
+  "temp_change": "ONE OF THE FOLLOWING: up_5, up_4, up_3, up_2, up_1, down_5, down_4, down_3, down_2, down_1",
+  "use_chance": 0.1
+}
+```
+
+* The `type` field is always `"complicated_bees:temp_unit"`.
+* The `input` field follows vanilla minecraft ingredient schema - an ID, a tag with a `#`, or an array containing IDs.
+* The `temp_change` field is the modifier added to the climate of the mellarium.
+* The `use_chance` field is the percentage chance that the recipe will consume the item every bee tick.
+
+## Hydroregulator
+
+```json
+{
+  "type": "complicated_bees:hydroregulator",
+  "input": {
+    "VANILLA MINECRAFT INGREDIENT JSON"
+  },
+  "output": {},
+  "humidity_change": "ONE OF THE FOLLOWING: up_5, up_4, up_3, up_2, up_1, down_5, down_4, down_3, down_2, down_1",
+  "use_chance": 0.1
+}
+```
+
+* The `type` field is always `"complicated_bees:temp_unit"`.
+* The `input` field follows vanilla minecraft ingredient schema - an ID, a tag with a `#`, or an array containing IDs.
+* The `output` field defines a [Product](#product) that this recipe will produce - this will only produce the output
+  when the `use_chance` is triggered.
+* The `humidity_change` field is the modifier added to the climate of the mellarium.
+* The `use_chance` field is the percentage chance that the recipe will consume the item every bee tick.
 
 # Genetics
 
