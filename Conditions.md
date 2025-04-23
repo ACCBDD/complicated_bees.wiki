@@ -91,6 +91,17 @@ This condition is satisfied when the dimension the apiary is in is the same as t
 }
 ```
 
+## Biome
+This condition is satisfied when the biome the apiary is in is the same as the one defined in the `dimension` field.
+
+```json
+{
+  "complicated_bees:dimension": {
+    "dimension": "A RESOURCE KEY POINTING TO A DIMENSION OR A # PREFIXED BIOME TAG KEY"
+  }
+}
+```
+
 ## Ecstatic
 This condition is satisfied when the queen is ecstatic.
 
