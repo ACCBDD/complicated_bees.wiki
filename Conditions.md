@@ -96,8 +96,8 @@ This condition is satisfied when the biome the apiary is in is the same as the o
 
 ```json
 {
-  "complicated_bees:dimension": {
-    "dimension": "A RESOURCE KEY POINTING TO A DIMENSION OR A # PREFIXED BIOME TAG KEY"
+  "complicated_bees:biome": {
+    "biome": "A RESOURCE KEY POINTING TO A DIMENSION OR A # PREFIXED BIOME TAG KEY"
   }
 }
 ```
