@@ -58,12 +58,22 @@ Simply place a bee in the top right slot and select a mutation on the left (if a
 
 # Bee Sorter
 
-The Bee Sorter is able to classify and sort bees that get piped into it. It can accept items from any side, taking them into its single-slot buffer, and will automatically output that item to any sides that have filters configured to match the item.
+The Bee Sorter is able to classify and sort bees that get piped into it. It can accept items from any side, taking them
+into its single-slot buffer, and will automatically output that item to any sides that have filters configured to match
+the item.
 
-Interact with the block to open the GUI. Each side of the block has a color on it, which correspond to rows in the GUI. 
+Interact with the block to open the GUI. Each side of the block has a color on it, which correspond to rows in the GUI.
 
 <p align="center">
     <img src="bee_sorter.png" alt="bee sorter" width=478px>
 </p>
 
-On the left, you have type filters - click these to swap between drone, princess, queen, any bee, non-bee, and no items allowed. The remaining six slots on each row are species filters, where 0 is the primary and 1 is the secondary. You can set these by left or right clicking on the slot with a bee or dragging one from a recipe browser.
+On the left, you have type filters - click these to swap between drone, princess, queen, any bee, non-bee, and no items
+allowed. The remaining six slots on each row are species filters, where 0 is the primary and 1 is the secondary. You can
+set these by left or right clicking on the slot with a bee or dragging one from a recipe browser.
+
+A side is selected based on how specific the filter is; for example, the bee sorter configured here will output any
+Forest-Plains drones to the white side, other drones with Forest as the primary species to the black side, and any other
+drones will be split randomly between the red and blue sides.
+
+By default, the sorter auto-exports - you can disable this with redstone.
