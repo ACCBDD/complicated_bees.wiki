@@ -2,7 +2,11 @@ All commands start with the `/combees` command.
 
 # `tracking`
 
-Usage: ```/combees tracking {player} {mutation|research|species} {clear|grant} {resource location}```
+Usage: 
+
+```/combees tracking {player} {mutation|research|species} {clear|grant} {resource location}```
+
+
 Adds to or clears the `mutation|research|species` tracker for a player.
 
 # `setgene`
