@@ -85,6 +85,21 @@ the `recipes` folder, much like vanilla datapack recipes. They are defined as fo
 * The `humidity_change` field is the modifier added to the climate of the mellarium.
 * The `use_chance` field is the percentage chance that the recipe will consume the item every bee tick.
 
+## Honey Generator
+
+```json
+{
+  "type": "complicated_bees:honey_generator",
+  "burn_time": 400,
+  "input": {
+    "BANILLA MINECRAFT INGREDIENT JSON"
+  }
+```
+
+* The `type` field is always `"complicated_bees:honey_generator"`.
+* The `burn_time` field is how long the item will burn for in the honey generator.
+* The `input` field follows vanilla minecraft ingredient schema - an ID, a tag with a `#`, or an array containing IDs.
+
 # Genetics
 
 There are a variety of things you can change and/or add on the genetic side of things - new species of bees, mutations,

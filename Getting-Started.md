@@ -63,14 +63,15 @@ fast, separating them by density - in this case, your combs into honey, wax, and
 </p>
 
 However, this spinning needs something with a little more oomph than some hot air from burning things. This is where a
-Generator comes in - by taking hot air from burning things, you can generate oomph! (or as others like to call it,
-Redstone Flux a.k.a. RF)
+Furnace Generator comes in - by taking hot air from burning things, you can generate oomph! (or as others like to call
+it, Redstone Flux a.k.a. RF)
 
 <p align="center">
     <img src="generatorrecipe.png" alt="generator recipe" width=470px>
 </p>
 
-Just put a generator next to a centrifuge, give it some fuel, and you'll have your centrifuge up and running in no time!
+Just put a furnace generator next to a centrifuge, give it some fuel, and you'll have your centrifuge up and running in
+no time!
 
 Most combs produce honey and wax, which have their uses - some combs, though, will produce special resources in addition
 to those.

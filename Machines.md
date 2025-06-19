@@ -77,3 +77,14 @@ Forest-Plains drones to the white side, other drones with Forest as the primary 
 drones will be split randomly between the red and blue sides.
 
 By default, the sorter auto-exports - you can disable this with redstone.
+
+# Honey Generator
+
+You'll quickly realize you have more honey than you know what to do with. While food is all good and well, you can also
+burn your excess honey (and certain other bee products) in the Honey Generator for more RF!
+
+# Machine Upgrades
+
+With enough bees producing combs, especially at an industrial scale, you'll want to start making your machines better.
+Ever-useful propolis and some other materials will make special modules that you can use to upgrade your machines! All
+machine upgrades stack multiplicatively, just like frames.
