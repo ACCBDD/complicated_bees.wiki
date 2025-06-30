@@ -28,6 +28,7 @@ the `recipes` folder, much like vanilla datapack recipes. They are defined as fo
 * The `type` field is always `"complicated_bees:centrifuge"`.
 * The `input` field is an item definition - this has support for specific nbt data/counts of the input item, but does
   NOT have support for tags.
+  * Note: the `nbt` field matches weakly - only keys defined in the object will be checked.
 * The `output` field defines [Products](#product) the recipe will produce.
 
 ## Mutator
