@@ -38,6 +38,8 @@ fully satisfied. If the bar on the left turns red, just hover over it to see wha
 Now that you have a queen content with her surroundings, she'll slowly produce combs and (eventually) die, leaving
 behind a princess and some drones. Start the cycle all over again, and you have (theoretically) infinite honey!
 
+Automation can insert bees and extract outputs from any side. Automation cannot insert or extract frames, however.
+
 # Environmental Conditions
 
 Bees need specific conditions to work in, which vary by species - generally, bees prefer to work in environments similar

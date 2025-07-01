@@ -12,27 +12,34 @@ To build it, place down a 3x3x3 cube of mellarium blocks. If you've done it righ
 
 Try not to build these across chunk borders or right next to each other.
 
+As a note, the Mellarium checks mutation conditions based on the block in the middle of its bottom layer - mutations
+that need blocks underneath the bee housing or similar should have those blocks placed underneath the center of the
+Mellarium.
+
+Automation can insert bees and extract outputs from any side.
+
 ## Modules
 
 ### Frame Housings
 
 Frame Housings can hold frames based on their tier - the basic can hold one, the regular two, and the large three. These
-frames will stack multiplicatively.
+frames will stack multiplicatively. Automation can extract and insert from any side.
 
 ### Mutator
 
 The Mutator consumes one catalyst every time a queen dies to increase the chance of it producing mutated offspring -
-check your recipe browser for possible catalysts.
+check your recipe browser for possible catalysts. Automation can insert from any side.
 
 ### Temperature Unit
 
 Every bee lifecycle tick, the Temperature Unit has a chance to consume specific items to increase or decrease the
-temperature of the Mellarium - check your recipe browser for possible fuels.
+temperature of the Mellarium - check your recipe browser for possible fuels. Automation can insert from any side.
 
 ### Hydroregulator
 
 Every bee lifecycle tick, the Hydroregulator has a chance to consume specific items to increase or decrease the humidity
-of the Mellarium, with a chance of producing a leftover - check your recipe browser.
+of the Mellarium, with a chance of producing a leftover - check your recipe browser. Automation can insert inputs and
+extract outputs from any side.
 
 ### Rain Shield
 
