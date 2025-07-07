@@ -19,6 +19,19 @@ Definition:
 }
 ```
 
+## Block Tag Under
+This condition is satisfied when the block under the apiary matches the defined block tag.
+
+Definition:
+
+```json
+{
+  "complicated_bees:block_under": {
+    "tag": "A BLOCK TAG"
+  }
+}
+```
+
 ## Daytime
 This condition is satisfied when the dimension that the apiary is in is daytime.
 
