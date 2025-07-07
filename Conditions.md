@@ -26,7 +26,7 @@ Definition:
 
 ```json
 {
-  "complicated_bees:block_under": {
+  "complicated_bees:block_tag_under": {
     "tag": "A BLOCK TAG"
   }
 }
