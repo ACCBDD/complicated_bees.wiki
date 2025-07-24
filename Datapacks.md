@@ -28,7 +28,7 @@ the `recipes` folder, much like vanilla datapack recipes. They are defined as fo
 * The `type` field is always `"complicated_bees:centrifuge"`.
 * The `input` field is an item definition - this has support for specific nbt data/counts of the input item, but does
   NOT have support for tags.
-  * Note: the `nbt` field matches weakly - only keys defined in the object will be checked.
+    * Note: the `nbt` field matches weakly - only keys defined in the object will be checked.
 * The `output` field defines [Products](#product) the recipe will produce.
 
 ## Mutator
@@ -114,6 +114,7 @@ for an item stack that can take nbt data, item count, and chance. It is defined 
 ```json
 {
   "item": "RESOURCE LOCATION",
+  "tag": "RESOURCE LOCATION",
   "count": "POSITIVE INT - OPTIONAL, DEFAULT 1",
   "nbt": {
     "NBT DATA - OPTIONAL, DEFAULT EMPTY"
@@ -122,7 +123,8 @@ for an item stack that can take nbt data, item count, and chance. It is defined 
 }
 ```
 
-The fields here are self-explanatory.
+The fields here are self-explanatory. One of either `item` or `tag` must be defined; if a `tag` is defined, the recipe
+will select the first item in the tag, sorted alphabetically (including namespace).
 
 ## Chromosome
 
