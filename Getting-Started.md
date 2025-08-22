@@ -38,6 +38,10 @@ fully satisfied. If the bar on the left turns red, just hover over it to see wha
 Now that you have a queen content with her surroundings, she'll slowly produce combs and (eventually) die, leaving
 behind a princess and some drones. Start the cycle all over again, and you have (theoretically) infinite honey!
 
+When the queen dies, it will produce offspring: always one princess, and a variable amount of drones (based on its
+fertility gene!) These drones will have a semi-random combination of genes from both parents. For more information,
+check out the [Genes section.](#genetics-overview)
+
 Automation can insert bees and extract outputs from any side. Automation cannot insert or extract frames, however.
 
 # Environmental Conditions

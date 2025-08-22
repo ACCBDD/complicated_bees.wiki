@@ -45,6 +45,72 @@ extract outputs from any side.
 
 Using the power of a heart of the sea, the Rain Shield protects bees from inclement weather.
 
+### Energy Cell
+
+The energy cell stores energy to be used by specific powered modules. It stores 200,000 RF by default.
+
+### Skybox
+
+The Skybox uses power to simulate a sky for any queen inside the Mellarium. It uses 10 RF/t by default.
+
+### Temporal Simulator
+
+The Temporal Simulator uses power to keep a queen inside the Mellarium awake non-stop. It uses 50 RF/t by default.
+
+### Output Hatch
+
+The Output Hatch tries to output as much as possible to an inventory touching it every four ticks.
+
+# Gyrofuge
+
+A [Mellarium](#mellarium) can produce thousands of combs every bee tick. You'll need something a little more powerful
+than a regular centrifuge (or even multiple!) to process those. This is where the Gyrofuge comes in - a multiblock
+solution to your overproduction woes.
+
+The Gyrofuge (without upgrades) processes combs in half the time and provides a baseline 1.5x multiplier to product
+chance. The Gyrofuge can be upgraded using modules, similar to the Mellarium.
+
+It is also important to note that non-base gyrofuge blocks can not be placed in the top layer of the Gyrofuge. The
+Gyrofuge also uses a trickle of power even when not doing anything.
+
+To build it, place down a 3x3x3 cube of gyrofuge blocks. If you've done it right, the cube will assemble like so:
+<p align="center">
+    <img src="gyrofuge.png" alt="gyrofuge" width=478px>
+</p>
+
+Try not to build these across chunk borders or right next to each other.
+
+## Modules
+
+### Energy Cell
+
+To have a Gyrofuge accept energy, you'll need at least one of these. They store 200,000 RF by default.
+
+### Input/Output Hatches
+
+Input and output hatches try to transfer as many items as the Gyrofuge can fit every 4 ticks.
+
+### Processing Unit
+
+Processing units increase the number of items processed at a type. By default, they add 1/4/8 to the number of items
+processed, a 0.6/0.5/0.25x multiplier to power efficiency, and 50/75/100 RF/t to the amount of energy used on standby.
+
+### Speed Unit
+
+Speed units increase the processing speed of the Gyrofuge. By default, they add a 1.25/1.5/1.75x multiplier to speed, a
+0.9/0.8/0.75x multiplier to power efficiency, and 10/25/50 RF/t to the amount of energy used on standby.
+
+### Efficiency Unit
+
+Efficiency units increase the power efficiency of the Gyrofuge. By default, they add a 1.5/2/3x multiplier to power
+efficiency, a 0.95/0.9/0.85x multiplier to speed, and 10/25/50 RF/t to the amount of energy used on standby.
+
+### Extraction Unit
+
+Extraction units increase the output chance of a recipe in the Gyrofuge. By default, they add a 1.1/1.25/1.5x multiplier
+to output chance, a 0.95/0.85/0.8x multiplier to speed, a 0.85/0.75/0.7x multiplier to power efficiency, and 25/50/100
+RF/t to the amount of energy used on standby.
+
 # Microscope
 
 The microscope is an invaluable tool for researching specimens. Place a bee in the top right slot to begin analyzing
