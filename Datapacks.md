@@ -13,11 +13,7 @@ the `recipes` folder, much like vanilla datapack recipes. They are defined as fo
 {
   "type": "complicated_bees:centrifuge",
   "input": {
-    "item": "RESOURCE LOCATION",
-    "count": "POSITIVE INT - OPTIONAL, DEFAULT 1",
-    "nbt": {
-      "NBT DATA - OPTIONAL, DEFAULT EMPTY"
-    }
+    "MINECRAFT INGREDIENT JSON"
   },
   "outputs": [
     "COMMA SEPARATED LIST OF Products - OPTIONAL, DEFAULT EMPTY"
@@ -26,9 +22,7 @@ the `recipes` folder, much like vanilla datapack recipes. They are defined as fo
 ```
 
 * The `type` field is always `"complicated_bees:centrifuge"`.
-* The `input` field is an item definition - this has support for specific nbt data/counts of the input item, but does
-  NOT have support for tags.
-    * Note: the `nbt` field matches weakly - only keys defined in the object will be checked.
+* The `input` field follows Minecraft ingredient schema - an ID, a tag with a `#`, an array containing ids, or any custom ingredient type.
 * The `output` field defines [Products](#product) the recipe will produce.
 
 ## Mutator
@@ -37,14 +31,14 @@ the `recipes` folder, much like vanilla datapack recipes. They are defined as fo
 {
   "type": "complicated_bees:mutator",
   "input": {
-    "VANILLA MINECRAFT INGREDIENT JSON"
+    "MINECRAFT INGREDIENT JSON"
   },
   "modifier": 4.0
 }
 ```
 
 * The `type` field is always `"complicated_bees:mutator"`.
-* The `input` field follows vanilla minecraft ingredient schema - an ID, a tag with a `#`, or an array containing IDs.
+* The `input` field follows Minecraft ingredient schema - an ID, a tag with a `#`, an array containing ids, or any custom ingredient type.
 * The `modifier` field is the multiplier added to the mutation chance of a bee.
 
 ## Temperature Unit
@@ -61,7 +55,7 @@ the `recipes` folder, much like vanilla datapack recipes. They are defined as fo
 ```
 
 * The `type` field is always `"complicated_bees:temp_unit"`.
-* The `input` field follows vanilla minecraft ingredient schema - an ID, a tag with a `#`, or an array containing IDs.
+* The `input` field follows Minecraft ingredient schema - an ID, a tag with a `#`, an array containing ids, or any custom ingredient type.
 * The `temp_change` field is the modifier added to the climate of the mellarium.
 * The `use_chance` field is the percentage chance that the recipe will consume the item every bee tick.
 
@@ -80,7 +74,7 @@ the `recipes` folder, much like vanilla datapack recipes. They are defined as fo
 ```
 
 * The `type` field is always `"complicated_bees:temp_unit"`.
-* The `input` field follows vanilla minecraft ingredient schema - an ID, a tag with a `#`, or an array containing IDs.
+* The `input` field follows Minecraft ingredient schema - an ID, a tag with a `#`, an array containing ids, or any custom ingredient type.
 * The `output` field defines a [Product](#product) that this recipe will produce - this will only produce the output
   when the `use_chance` is triggered.
 * The `humidity_change` field is the modifier added to the climate of the mellarium.
@@ -99,7 +93,7 @@ the `recipes` folder, much like vanilla datapack recipes. They are defined as fo
 
 * The `type` field is always `"complicated_bees:honey_generator"`.
 * The `burn_time` field is how long the item will burn for in the honey generator.
-* The `input` field follows vanilla minecraft ingredient schema - an ID, a tag with a `#`, or an array containing IDs.
+* The `input` field follows Minecraft ingredient schema - an ID, a tag with a `#`, an array containing ids, or any custom ingredient type.
 
 # Genetics
 
@@ -116,8 +110,8 @@ for an item stack that can take nbt data, item count, and chance. It is defined 
   "item": "RESOURCE LOCATION",
   "tag": "RESOURCE LOCATION",
   "count": "POSITIVE INT - OPTIONAL, DEFAULT 1",
-  "nbt": {
-    "NBT DATA - OPTIONAL, DEFAULT EMPTY"
+  "components": {
+    "COMPONENT DATA - OPTIONAL, DEFAULT EMPTY"
   },
   "chance": "FLOAT BETWEEN 1 AND 0 - OPTIONAL, DEFAULT 1"
 }
