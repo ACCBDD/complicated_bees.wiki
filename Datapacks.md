@@ -95,9 +95,35 @@ the `recipes` folder, much like vanilla datapack recipes. They are defined as fo
 * The `burn_time` field is how long the item will burn for in the honey generator.
 * The `input` field follows Minecraft ingredient schema - an ID, a tag with a `#`, an array containing ids, or any custom ingredient type.
 
+## Mutation
+
+A Mutation is a 'recipe' that takes two species and has a chance of producing a third species. Every time two
+chromosomes combine, if the two chromosomes can result in a `Mutation`, the mod will roll to see if a `Mutation` occurs.
+If it does, the game wholesale replaces the resulting chromosome with the
+result [Species'](#species) `default_chromosome`. They are defined as follows:
+
+```json
+{
+  "first": "Species RESOURCE LOCATION",
+  "second": "Species RESOURCE LOCATION",
+  "result": "Species RESOURCE LOCATION",
+  "chance": "FLOAT BETWEEN 1 AND 0",
+  "conditions": {
+    "OPTIONAL": "DEFAULT BLANK"
+  }
+}
+```
+
+* The `first`, `second`, and `result` fields are resource locations pointing to [Species](#species) for their respective
+  roles.
+* The `chance` field defines the chance that a collision of the `first` and `second` species will result in
+  the `result` [Species](#species).
+* The `conditions` field defines [special conditions](Conditions) that must be met for the mutation to occur; all
+  conditions need to be satisfied for the mutation to be possible.
+
 # Genetics
 
-There are a variety of things you can change and/or add on the genetic side of things - new species of bees, mutations,
+There are a variety of things you can change and/or add on the genetic side of things - new species of bees
 and combs, for example.
 
 ## Product
@@ -222,32 +248,6 @@ the datapack folder structure, they belong in the `complicated_bees/flower` fold
 
 * The `blocks` field defines a list of blocks that will count as this `Flower`.
 * The `tags` field defines a list of block tags that will count as this `Flower`.
-
-## Mutation
-
-A Mutation is a 'recipe' that takes two species and has a chance of producing a third species. Every time two
-chromosomes combine, if the two chromosomes can result in a `Mutation`, the mod will roll to see if a `Mutation` occurs.
-If it does, the game wholesale replaces the resulting chromosome with the
-result [Species'](#species) `default_chromosome`. They are defined as follows:
-
-```json
-{
-  "first": "Species RESOURCE LOCATION",
-  "second": "Species RESOURCE LOCATION",
-  "result": "Species RESOURCE LOCATION",
-  "chance": "FLOAT BETWEEN 1 AND 0",
-  "conditions": {
-    "OPTIONAL": "DEFAULT BLANK"
-  }
-}
-```
-
-* The `first`, `second`, and `result` fields are resource locations pointing to [Species](#species) for their respective
-  roles.
-* The `chance` field defines the chance that a collision of the `first` and `second` species will result in
-  the `result` [Species](#species).
-* The `conditions` field defines [special conditions](Conditions) that must be met for the mutation to occur; all
-  conditions need to be satisfied for the mutation to be possible.
 
 # Worldgen
 
